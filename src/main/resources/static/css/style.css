@@ -1,0 +1,113 @@
+:root {
+    /* Paleta de Colores Neutros */
+    --primary-blue: #243b55;    /* Azul Petróleo profundo */
+    --accent-burgundy: #6d1b1b; /* Burdeos / Vino desaturado */
+    --light-bg: #f5f6f7;        /* Gris neutro muy claro para el fondo */
+    --text-dark: #2c3e50;       /* Texto principal */
+    --text-muted: #7f8c8d;      /* Texto secundario */
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* --- Navegación --- */
+.navbar {
+    background-color: var(--primary-blue) !important;
+    border-bottom: 3px solid var(--accent-burgundy); /* Detalle burdeos */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    color: var(--white) !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* --- Tarjetas (Cards) --- */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    background-color: var(--white);
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: var(--white);
+    border-bottom: 1px solid #eee;
+    color: var(--accent-burgundy); /* Título en burdeos */
+    font-weight: 600;
+}
+
+/* --- Tablas --- */
+.table thead {
+    background-color: #eceff1;
+    color: var(--primary-blue);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(36, 59, 85, 0.02);
+}
+
+/* --- Botones --- */
+.btn-primary {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-burgundy) !important; /* Cambio a burdeos al pasar el mouse */
+    border-color: var(--accent-burgundy) !important;
+    transform: translateY(-1px);
+}
+
+.btn-outline-danger {
+    color: var(--accent-burgundy);
+    border-color: var(--accent-burgundy);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--accent-burgundy);
+    color: white;
+}
+
+/* --- Formularios --- */
+.form-label {
+    font-weight: 600;
+    color: var(--primary-blue);
+    font-size: 0.9rem;
+}
+
+.form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.25rem rgba(36, 59, 85, 0.1);
+}
+
+/* --- Tipografía --- */
+h2, h3 {
+    color: var(--primary-blue);
+    font-weight: 700;
+    position: relative;
+}
+
+/* Detalle decorativo debajo de los títulos principales */
+h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: var(--accent-burgundy);
+    margin-top: 5px;
+}
